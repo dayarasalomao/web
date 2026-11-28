@@ -5,7 +5,7 @@ metaDescription: >-
   Quanto tempo de afastamento e de dor esperar após a cirurgia de hemorroida? Compare convencional, laser de diodo e laser de CO2 e veja o que perguntar antes.
 slug: pos-operatorio-cirurgia-hemorroidas-o-que-esperar
 publishDate: 2026-09-01
-lastModified: 2026-10-12
+lastModified: '2026-11-28'
 primaryKeyword: pós-operatório cirurgia de hemorroidas
 secondaryKeywords:
   - recuperação cirurgia de hemorroidas
@@ -21,6 +21,20 @@ image:
   height: 768
 featured: true
 order: 26
+sources:
+  - title: >-
+      Hemorroidoplastia a laser versus hemorroidectomia convencional em hemorroidas de grau II e III:
+      revisão sistemática e metanálise (Wee e colaboradores)
+    organization: Annals of Coloproctology
+    url: https://www.coloproctol.org/journal/view.php?number=1975
+    publishedAt: '2023-01-03'
+    accessedAt: '2026-11-28'
+  - title: >-
+      Hemorroidectomia de Milligan-Morgan com laser de CO2 ou bisturi: ensaio clínico randomizado
+      (Pandini e colaboradores)
+    organization: Colorectal Disease
+    url: https://pubmed.ncbi.nlm.nih.gov/16919112/
+    accessedAt: '2026-11-28'
 relatedPosts:
   - primeiros-30-dias-hemorroidectomia-laser-co2
   - hemorroidas-qual-tecnica-cirurgica-escolher
@@ -37,8 +51,8 @@ faqs:
   - question: Quanto tempo leva a recuperação de uma cirurgia de hemorroidas?
     answer: >-
       Na cirurgia convencional, o retorno ao trabalho e às atividades normais
-      costuma levar de 3 a 4 semanas. Com laser de diodo, estudos mostram um
-      retorno em média cerca de 9 a 11 dias mais cedo. O tempo real varia
+      costuma levar de 2 a 4 semanas. Com laser de diodo, estudos mostram um
+      retorno em média cerca de 11 a 12 dias mais cedo. O tempo real varia
       conforme o caso e o tipo de atividade.
   - question: A hemorroida pode voltar depois da cirurgia?
     answer: >-
@@ -71,7 +85,7 @@ Não existe uma técnica "perfeita". Cada uma tem vantagens e desvantagens, e o 
 O que esperar no pós-operatório:
 
 * **Dor:** costuma ser a técnica mais dolorosa entre as três. É comum precisar de analgésicos fortes nas primeiras duas semanas.
-* **Tempo de recuperação:** o retorno ao trabalho e às atividades normais costuma levar de 3 a 4 semanas.
+* **Tempo de recuperação:** o retorno ao trabalho e às atividades normais costuma levar de 2 a 4 semanas: cerca de 2 semanas para trabalho de escritório e até 4 semanas para trabalho físico.
 * **Complicações possíveis mais comuns:** sangramento, em cerca de 6 em cada 100 pacientes, e dor prolongada que exige mais tempo de repouso.
 * **Vantagem principal:** é uma técnica com excelentes resultados a longo prazo, com baixa chance de a hemorroida voltar.
 
@@ -83,7 +97,7 @@ O que esperar no pós-operatório:
 
 * **Dor:** os estudos mostram diferença a favor do laser no primeiro dia, na primeira semana e no primeiro mês.
 * **Uso de analgésicos:** menor quantidade e por menos tempo, em média cerca de 2 a 3 dias a menos de uso de analgésicos fortes.
-* **Tempo de recuperação:** retorno mais rápido às atividades diárias, em média cerca de 9 a 11 dias mais cedo do que com a cirurgia convencional.
+* **Tempo de recuperação:** retorno mais rápido às atividades diárias, em média cerca de 11 a 12 dias mais cedo do que com a cirurgia convencional, com evidência de baixa certeza.
 * **Cuidado com o curativo:** costuma ser mais simples, já que não há uma ferida aberta extensa.
 * **Ponto de atenção:** alguns estudos mostram chance maior de a hemorroida voltar no médio prazo em hemorroidas volumosas. Por isso, essa técnica costuma ser indicada com mais critério, principalmente em hemorroidas internas de grau II e no máximo III.
 

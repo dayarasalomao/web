@@ -7,7 +7,7 @@ metaDescription: >-
   realmente indicada.
 slug: plicoma-anal-laser-co2
 publishDate: 2026-04-15
-lastModified: 2026-10-13
+lastModified: '2026-11-28'
 primaryKeyword: plicoma anal laser CO2
 secondaryKeywords:
   - remoção de plicoma anal
@@ -34,9 +34,9 @@ faqs:
     answer: >-
       O eletrocautério gera calor que se propaga pelo tecido ao redor, causando
       mais dano térmico e mais inflamação. O laser de CO2 vaporiza camadas
-      finas com controle milimétrico. Além do pós-operatório mais confortável,
-      esse menor dano térmico reduz o risco de o plicoma voltar a se formar no
-      mesmo local.
+      finas com controle milimétrico. O menor dano térmico pode deixar o
+      pós-operatório mais confortável e reduzir o risco de o plicoma voltar a
+      se formar no mesmo local, embora os estudos comparativos sejam escassos.
   - question: O plicoma pode voltar depois de removido?
     answer: >-
       Pode, especialmente se os fatores que o causaram continuarem presentes,
@@ -91,7 +91,7 @@ Na prática, isso significa três coisas durante a plicomectomia:
 
 * **Corte com controle milimétrico:** o tecido é removido em camadas, com pouca agressão às áreas vizinhas.
 * **Selagem simultânea dos vasos:** o próprio laser fecha os pequenos vasos enquanto corta, o que reduz o sangramento.
-* **Menos inchaço depois:** com menor dano térmico lateral, a resposta inflamatória tende a ser menor, e a cicatrização acontece de forma mais limpa.
+* **Menos inchaço depois:** com menor dano térmico lateral, a resposta inflamatória tende a ser menor. Estudos comparando diretamente as técnicas no plicoma ainda são escassos.
 
 ## O ponto que quase ninguém explica: a técnica influencia a recidiva
 

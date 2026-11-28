@@ -55,10 +55,10 @@ export const TREATMENTS: Treatment[] = [
     metaDescription:
       'Tratamento cirúrgico para hemorroidas com precisão, menor trauma tecidual e recuperação orientada com a Dra. Dayara Salomão.',
     summary:
-      'Procedimento indicado para casos selecionados de doença hemorroidária com foco em precisão cirúrgica, controle do trauma local e recuperação mais confortável.',
+      'Procedimento indicado para casos selecionados de doença hemorroidária com foco em precisão cirúrgica e controle do trauma local.',
     howItWorks: [
       'O laser de CO2 emite um feixe de luz que é fortemente absorvido pela água presente no tecido. Em vez de apenas coagular, como faz o eletrocautério, ele vaporiza camadas finas de tecido com controle milimétrico.',
-      'A hemorroidectomia com laser de CO2 continua sendo uma cirurgia com cortes: o que muda é o instrumento que faz o corte. Trocar o eletrocautério pelo laser reduz o dano térmico ao tecido vizinho, o que se traduz em menor inflamação no pós-operatório, menos dor, cicatrização mais rápida e melhor resultado estético.',
+      'A hemorroidectomia com laser de CO2 continua sendo uma cirurgia com cortes: o que muda é o instrumento que faz o corte. Trocar o eletrocautério pelo laser reduz o dano térmico ao tecido vizinho, o que pode diminuir a inflamação e a dor nos primeiros dias. A evidência específica do laser de CO2 ainda é limitada: um ensaio clínico com 40 pacientes não encontrou diferença no retorno às atividades em relação ao bisturi.',
       'Por essa precisão, o laser de CO2 é especialmente útil em hemorroidas externas e plicomas, e pode ser usado na técnica excisional de hemorroidas internas quando a avaliação indica.',
     ],
     overview: [
@@ -75,7 +75,6 @@ export const TREATMENTS: Treatment[] = [
       'Corte com precisão milimétrica e menor dano térmico ao tecido saudável ao redor.',
       'Menos dor no pós-operatório imediato: revisões da literatura mostram que técnicas a laser tendem a doer menos nas primeiras 12 a 24 horas do que a cirurgia convencional.',
       'Menos sangramento no pós-operatório nos estudos disponíveis, já que o laser sela pequenos vasos enquanto corta.',
-      'Cicatrização acelerada e melhor resultado estético, com maior satisfação relatada em estudos comparativos.',
       'Planejamento cirúrgico individualizado conforme o grau, o volume e o tipo de hemorroida.',
     ],
     carePath: [
@@ -103,7 +102,7 @@ export const TREATMENTS: Treatment[] = [
     ],
     mappedDiseaseNames: ['Doença Hemorroidária'],
     keywords: ['hemorroidectomia laser CO2', 'cirurgia hemorroidas', 'tratamento hemorroidas'],
-    lastUpdated: '2026-09-01',
+    lastUpdated: '2026-11-28',
   },
   {
     slug: 'hemorroidas-sem-corte-laser-diodo',
@@ -135,7 +134,7 @@ export const TREATMENTS: Treatment[] = [
     benefits: [
       'Menos dor no pós-operatório. Os estudos disponíveis mostram diferença a favor do laser no primeiro dia, na primeira semana e no primeiro mês.',
       'Menor uso de analgésicos: em média, cerca de 2 a 3 dias a menos de analgésicos fortes.',
-      'Retorno às atividades em média cerca de 9 a 11 dias mais cedo nos estudos disponíveis. O tempo real varia conforme o caso.',
+      'Retorno às atividades em média cerca de 11 a 12 dias mais cedo nos estudos disponíveis, com evidência de baixa certeza. O tempo real varia conforme o caso.',
       'Cuidado com o curativo mais simples, já que não há uma ferida aberta extensa.',
       'Menor risco de complicações como retenção urinária e estreitamento do canal anal.',
     ],
@@ -157,7 +156,7 @@ export const TREATMENTS: Treatment[] = [
       {
         question: 'Quanto tempo depois consigo voltar ao trabalho?',
         answer:
-          'Estudos apontam um retorno em média cerca de 9 a 11 dias mais cedo do que na cirurgia convencional, que costuma exigir de 3 a 4 semanas. O tempo real varia conforme o caso e o tipo de atividade, e é combinado na consulta.',
+          'Estudos apontam um retorno em média cerca de 11 a 12 dias mais cedo do que na cirurgia convencional, que costuma exigir de 2 a 4 semanas. O tempo real varia conforme o caso e o tipo de atividade, e é combinado na consulta.',
       },
     ],
     relatedBlogSlugs: [
@@ -169,7 +168,7 @@ export const TREATMENTS: Treatment[] = [
     ],
     mappedDiseaseNames: ['Doença Hemorroidária'],
     keywords: ['hemorroidas sem corte laser', 'tratamento hemorroidas sem corte', 'hemorroidas'],
-    lastUpdated: '2026-09-01',
+    lastUpdated: '2026-11-28',
   },
   {
     slug: 'ligadura-elastica-hemorroidas-internas',
@@ -372,7 +371,7 @@ export const TREATMENTS: Treatment[] = [
       'Procedimento para remoção de excesso de pele anal quando há desconforto, dificuldade de higiene ou incômodo funcional e estético relevante.',
     howItWorks: [
       'O laser de CO2 vaporiza camadas finas de tecido com controle milimétrico, em vez de apenas coagular como faz o eletrocautério. Na plicomectomia, isso permite remover a sobra de pele selando os vasos ao mesmo tempo.',
-      'O resultado prático é menos inchaço e uma cicatrização mais limpa e rápida do que na remoção com eletrocautério.',
+      'O menor dano térmico pode resultar em menos inchaço depois da remoção. Os estudos comparando diretamente as duas técnicas no plicoma são escassos.',
       'A técnica escolhida também tem efeito sobre a recidiva: plicomas retirados com eletrocautério sofrem maior dano térmico e mais inflamação, e com isso têm maior risco de voltar a se formar no mesmo local.',
     ],
     overview: [
@@ -389,8 +388,8 @@ export const TREATMENTS: Treatment[] = [
     ],
     benefits: [
       'Remoção com precisão milimétrica, selando os vasos durante o próprio corte.',
-      'Menos inchaço e cicatrização mais limpa do que na remoção com eletrocautério.',
-      'Menor dano térmico ao tecido vizinho, o que reduz o risco de o plicoma voltar a se formar no local.',
+      'Menor dano térmico, o que pode reduzir o inchaço depois da remoção.',
+      'Menos inflamação local, o que pode reduzir o risco de o plicoma voltar a se formar no mesmo lugar.',
       'Orientação pós-procedimento voltada a conforto e cicatrização.',
     ],
     carePath: [
@@ -427,7 +426,7 @@ export const TREATMENTS: Treatment[] = [
     ],
     mappedDiseaseNames: ['Plicoma Anal'],
     keywords: ['plicoma anal laser CO2', 'remoção plicoma anal', 'proctologista'],
-    lastUpdated: '2026-09-01',
+    lastUpdated: '2026-11-28',
   },
   {
     slug: 'toxina-botulinica-fissura-anal',
@@ -533,7 +532,7 @@ export const TREATMENTS: Treatment[] = [
       {
         question: 'O tratamento a laser dói?',
         answer:
-          'O procedimento é feito com anestesia local ou sedação rápida, conforme a extensão das lesões. O laser de CO2 vaporiza apenas a lesão, poupando o tecido saudável ao redor, o que costuma resultar em menos desconforto e melhor cicatrização.',
+          'O procedimento é feito com anestesia local ou sedação rápida, conforme a extensão das lesões. O laser de CO2 vaporiza apenas a lesão, poupando o tecido saudável ao redor, com o objetivo de reduzir o trauma local.',
       },
       {
         question: 'As lesões podem voltar depois do tratamento?',
@@ -550,7 +549,7 @@ export const TREATMENTS: Treatment[] = [
     ],
     mappedDiseaseNames: ['HPV Anal'],
     keywords: ['HPV perianal laser CO2', 'tratamento HPV anal', 'HPV anal'],
-    lastUpdated: '2026-09-01',
+    lastUpdated: '2026-11-28',
   },
   {
     slug: 'tratamento-prurido-anal',

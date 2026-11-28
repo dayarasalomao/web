@@ -6,7 +6,7 @@ metaDescription: >-
   cirurgia proctológica, o que cada tecnologia faz no tecido e seus benefícios.
 slug: eletrocauterio-laser-diodo-laser-co2-diferencas
 publishDate: 2026-09-01
-lastModified: 2026-09-01
+lastModified: '2026-11-28'
 primaryKeyword: eletrocautério x laser de diodo x laser de CO2
 secondaryKeywords:
   - diferença entre laser de diodo e laser de CO2
@@ -103,7 +103,7 @@ Benefícios:
 
 * Alta precisão de corte, útil em lesões superficiais e delicadas da região anal.
 * Menor sangramento em procedimentos superficiais, já que o próprio laser sela pequenos vasos ao cortar.
-* Boa cicatrização estética em lesões de pele.
+* Precisão útil em lesões de pele.
 
 ## Resumo comparativo
 
