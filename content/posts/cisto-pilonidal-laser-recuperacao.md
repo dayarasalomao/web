@@ -5,8 +5,8 @@ metaDescription: >-
   Depois da cirurgia de cisto pilonidal a laser, quando dá para sentar, trabalhar e treinar? Veja o
   que os estudos mostram sobre recuperação, cicatrização e risco de o cisto voltar.
 slug: cisto-pilonidal-laser-recuperacao
-publishDate: '2026-11-26'
-lastModified: '2026-11-26'
+publishDate: '2026-11-27'
+lastModified: '2026-11-27'
 coverImage:
   src: /assets/blog/capa-cisto-pilonidal-laser-recuperacao.webp
   alt: Cadeira azul-petróleo com almofada creme diante de uma mesa, com tapete de exercício e tênis ao lado.

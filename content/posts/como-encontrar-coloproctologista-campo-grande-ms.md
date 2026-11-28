@@ -6,7 +6,7 @@ metaDescription: >-
   e organizar sua primeira consulta com privacidade.
 slug: como-encontrar-coloproctologista-campo-grande-ms
 publishDate: '2026-10-12'
-lastModified: 2026-10-13
+lastModified: '2026-11-26'
 primaryKeyword: como encontrar um coloproctologista em campo grande (ms)
 secondaryKeywords:
   - como escolher proctologista

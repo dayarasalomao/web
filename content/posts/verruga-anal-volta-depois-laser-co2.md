@@ -5,8 +5,8 @@ metaDescription: >-
   Verruga anal pode voltar depois do laser de CO2? Entenda por que o HPV causa recidiva, quem tem
   mais risco e o que ajuda a reduzir a chance de as lesões reaparecerem.
 slug: verruga-anal-volta-depois-laser-co2
-publishDate: '2026-11-26'
-lastModified: '2026-11-26'
+publishDate: '2026-11-27'
+lastModified: '2026-11-27'
 coverImage:
   src: /assets/blog/capa-verruga-anal-volta-depois-laser-co2.webp
   alt: Canteiro de terra arrumado com uma pequena pá e um regador azul-petróleo ao lado.

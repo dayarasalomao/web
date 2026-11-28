@@ -777,7 +777,7 @@ export const TREATMENTS: Treatment[] = [
     ],
     mappedDiseaseNames: ['Constipação'],
     keywords: ['tratamento constipação', 'intestino preso', 'constipação intestinal'],
-    lastUpdated: '2026-11-12',
+    lastUpdated: '2026-11-26',
   },
   {
     slug: 'avaliacao-diarreia-cronica',
@@ -892,7 +892,7 @@ export const TREATMENTS: Treatment[] = [
     ],
     mappedDiseaseNames: ['Diarreia Crônica'],
     keywords: ['diarreia crônica tratamento', 'diarreia persistente', 'coloproctologista diarreia'],
-    lastUpdated: '2026-11-12',
+    lastUpdated: '2026-11-26',
   },
   {
     slug: 'tratamento-sindrome-intestino-irritavel',
