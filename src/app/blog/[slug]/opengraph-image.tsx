@@ -2,6 +2,10 @@ import { SEO_DOCTOR_NAME } from '@/constants'
 import { getAllPostSlugs, getPostBySlug } from '@/lib/blog'
 import { isTeachingFigure, OG_CONTENT_TYPE, OG_PHOTOS, OG_SIZE, renderFigureCard, renderPhotoCard } from '@/lib/og'
 
+// Scheduled posts (future publishDate) go live without a redeploy: pages
+// that list or render posts regenerate at most once an hour.
+export const revalidate = 3600
+
 export const alt = `Artigo da ${SEO_DOCTOR_NAME}`
 export const size = OG_SIZE
 export const contentType = OG_CONTENT_TYPE

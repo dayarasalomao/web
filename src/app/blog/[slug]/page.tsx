@@ -16,6 +16,10 @@ import { buildBlogPostGraph, serializeJsonLd } from '@/lib/structured-data'
 import { getTreatmentByRelatedBlogSlug } from '@/lib/treatments'
 import { CRM_FULL, RQE_FULL, SEO_DOCTOR_NAME, WHATSAPP_URL } from '@/constants'
 
+// Scheduled posts (future publishDate) go live without a redeploy: pages
+// that list or render posts regenerate at most once an hour.
+export const revalidate = 3600
+
 interface BlogPostPageProps {
   params: Promise<{
     slug: string

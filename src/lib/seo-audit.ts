@@ -1,4 +1,4 @@
-import { getAllPosts, getRelatedPosts, type BlogPost } from './blog.ts'
+import { getAllPosts, getRelatedPosts, isPostPublished, type BlogPost } from './blog.ts'
 import { getIndexableLocations } from './locations.ts'
 import { STRATEGIC_SEARCH_TARGETS } from './seo-map.ts'
 import { getAllTreatments, getRelatedPostsForTreatment, type Treatment } from './treatments.ts'
@@ -77,8 +77,11 @@ export function auditEditorialInboundLinks(
     }))
 }
 
-export function runSeoContentAudit(): SeoAuditIssue[] {
-  const posts = getAllPosts()
+export function runSeoContentAudit(today?: string): SeoAuditIssue[] {
+  // Scheduled posts are audited too, so a draft is checked before its date.
+  const posts = getAllPosts({ includeScheduled: true })
+  const publishedPosts = posts.filter((post) => isPostPublished(post, today))
+  const postsBySlug = new Map(posts.map((post) => [post.slug, post]))
   const treatments = getAllTreatments()
   const locations = getIndexableLocations()
   const issues: SeoAuditIssue[] = []
@@ -119,7 +122,26 @@ export function runSeoContentAudit(): SeoAuditIssue[] {
   }
 
   for (const post of posts) {
+    if (post.lastModified < post.publishDate) {
+      issues.push({
+        severity: 'error',
+        code: 'lastmod-before-publish',
+        message: `${post.slug} tem lastModified (${post.lastModified}) anterior ao publishDate (${post.publishDate}).`,
+      })
+    }
+
     for (const href of markdownInternalLinks(post.content)) {
+      const target = href.startsWith('/blog/') ? postsBySlug.get(href.slice('/blog/'.length)) : undefined
+      // A link is only safe once its target is live: a published post (or one
+      // scheduled earlier) must not point at a post that goes live later.
+      if (target && target.publishDate > post.publishDate && !isPostPublished(target, today)) {
+        issues.push({
+          severity: 'error',
+          code: 'scheduled-internal-link',
+          message: `${post.slug} aponta para ${href}, que só será publicado em ${target.publishDate}.`,
+        })
+        continue
+      }
       if (!knownPaths.has(href)) {
         issues.push({
           severity: 'error',
@@ -130,7 +152,7 @@ export function runSeoContentAudit(): SeoAuditIssue[] {
     }
   }
 
-  issues.push(...auditEditorialInboundLinks(posts, treatments))
+  issues.push(...auditEditorialInboundLinks(publishedPosts, treatments))
 
   for (const treatment of treatments) {
     if (treatment.relatedBlogSlugs.length === 0) {
