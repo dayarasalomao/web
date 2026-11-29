@@ -10,7 +10,7 @@ const NEW_POSTS = [
   ['pomada-hemorroida-resolve', 'Pomada para hemorroida resolve? Limites e cuidados', '2026-10-12'],
   ['hemorroida-externa-trombosada', 'Hemorroida trombosada: caroço dolorido e tratamento', '2026-10-12'],
   ['hemorroida-tem-cura-ou-passa-sozinha', 'Hemorroida tem cura ou passa sozinha?', '2026-11-12'],
-  ['como-encontrar-coloproctologista-campo-grande-ms', 'Como encontrar um coloproctologista em Campo Grande (MS)', '2026-10-13'],
+  ['como-encontrar-coloproctologista-campo-grande-ms', 'Como encontrar um coloproctologista em Campo Grande (MS)', '2026-11-26'],
 ] as const
 
 describe('new patient guides (BLOG-01/LOCAL-01/GRAPH-01)', () => {
@@ -107,7 +107,7 @@ describe('new patient guides (BLOG-01/LOCAL-01/GRAPH-01)', () => {
       const post = getPostBySlug(slug)
       assert.ok(post)
       assert.equal(post.seoTitle, seoTitle)
-      assert.equal(post.publishDate, '2026-11-26')
+      assert.equal(post.publishDate, '2026-11-27')
       assert.equal(post.image, undefined)
       assert.ok(post.coverImage)
       assert.ok((post.faqs?.length ?? 0) >= 4)

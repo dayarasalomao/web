@@ -201,7 +201,7 @@ export const LOCATIONS: PracticeLocation[] = [
     ],
     indexable: true,
     showAppointmentCta: true,
-    lastUpdated: '2026-11-25',
+    lastUpdated: '2026-11-26',
   },
 ]
 

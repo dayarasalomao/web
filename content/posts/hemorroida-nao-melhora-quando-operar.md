@@ -5,8 +5,8 @@ metaDescription: >-
   Hemorroida que não melhora com dieta, pomada e remédio? Veja os sinais de que é hora de avaliar a
   cirurgia, o que é a hemorroidoplastia a laser e quais são os limites da técnica.
 slug: hemorroida-nao-melhora-quando-operar
-publishDate: '2026-11-26'
-lastModified: '2026-11-26'
+publishDate: '2026-11-27'
+lastModified: '2026-11-27'
 coverImage:
   src: /assets/blog/capa-hemorroida-nao-melhora-quando-operar.webp
   alt: Caminho de pedra clara que se divide em dois, com um pequeno banco azul-petróleo na bifurcação.

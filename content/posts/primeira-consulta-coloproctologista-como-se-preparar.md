@@ -6,7 +6,7 @@ metaDescription: >-
   levar, como pode ser o exame e quando avisar sobre dor intensa.
 slug: primeira-consulta-coloproctologista-como-se-preparar
 publishDate: 2026-08-10
-lastModified: 2026-10-13
+lastModified: '2026-11-26'
 primaryKeyword: primeira consulta com coloproctologista
 secondaryKeywords:
   - como se preparar para consulta com proctologista

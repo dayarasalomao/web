@@ -5,8 +5,8 @@ metaDescription: >-
   Fístula anal fecha sozinha? Entenda por que o trajeto costuma continuar aberto, os sinais para
   procurar o especialista e quando o laser FiLaC pode ser indicado.
 slug: fistula-anal-fecha-sozinha
-publishDate: '2026-11-26'
-lastModified: '2026-11-26'
+publishDate: '2026-11-27'
+lastModified: '2026-11-27'
 coverImage:
   src: /assets/blog/capa-fistula-anal-fecha-sozinha.webp
   alt: Camadas de papel em tons de bege atravessadas por um canal azul-petróleo coberto na superfície.
