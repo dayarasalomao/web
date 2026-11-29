@@ -13,10 +13,6 @@ import {
 } from '@/lib/structured-data'
 import { BLOG_DEFAULT_OG_IMAGE, SEO_LOCATION_WITH_STATE, WHATSAPP_URL } from '@/constants'
 
-// Scheduled posts (future publishDate) go live without a redeploy: pages
-// that list or render posts regenerate at most once an hour.
-export const revalidate = 3600
-
 const BLOG_TITLE = `Blog de coloproctologia em ${SEO_LOCATION_WITH_STATE} | Dra. Dayara`
 const BLOG_DESCRIPTION =
   'Conteúdos sobre hemorroidas, fissura anal, fístula, HPV perianal, cisto pilonidal e tecnologias minimamente invasivas em coloproctologia.'

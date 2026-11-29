@@ -10,10 +10,6 @@ import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
 import LatestArticles from '@/components/LatestArticles'
 
-// Scheduled posts (future publishDate) go live without a redeploy: pages
-// that list or render posts regenerate at most once an hour.
-export const revalidate = 3600
-
 export default function Home() {
   return (
     <main id="main-content" className="min-h-screen">

@@ -46,10 +46,6 @@ import {
 } from '@/lib/profile'
 import { getTreatmentBySlug } from '@/lib/treatments'
 
-// Scheduled posts (future publishDate) go live without a redeploy: pages
-// that list or render posts regenerate at most once an hour.
-export const revalidate = 3600
-
 interface LocationPageProps {
   params: Promise<{ slug: string }>
 }

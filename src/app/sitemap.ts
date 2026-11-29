@@ -6,10 +6,6 @@ import { getIndexableLocations } from '@/lib/locations'
 import { FAQ_LAST_UPDATED } from '@/lib/faq'
 import { PROFILE_LAST_UPDATED } from '@/lib/profile'
 
-// Scheduled posts (future publishDate) go live without a redeploy: pages
-// that list or render posts regenerate at most once an hour.
-export const revalidate = 3600
-
 const CANONICAL_SITE_URL = SITE_URL.endsWith('/') ? SITE_URL.slice(0, -1) : SITE_URL
 
 function canonicalUrl(path = ''): string {

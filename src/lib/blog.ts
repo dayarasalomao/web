@@ -100,43 +100,6 @@ const REQUIRED_FIELDS: (keyof BlogPostMeta)[] = [
 
 const DATE_FALLBACK = new Date().toISOString().slice(0, 10)
 
-/** Publication calendar of the site: posts go live at midnight in Brasília. */
-export const SITE_TIME_ZONE = 'America/Sao_Paulo'
-
-export interface PostQueryOptions {
-  /** Include posts whose `publishDate` is still in the future. */
-  includeScheduled?: boolean
-  /** `YYYY-MM-DD` to evaluate against; defaults to today in SITE_TIME_ZONE. */
-  today?: string
-}
-
-/** Today's date (`YYYY-MM-DD`) on the site's publication calendar. */
-export function getSiteToday(now: Date = new Date()): string {
-  return new Intl.DateTimeFormat('en-CA', {
-    timeZone: SITE_TIME_ZONE,
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(now)
-}
-
-/**
- * A post with a future `publishDate` is scheduled: it stays out of every
- * listing, the sitemap and the Markdown views, and its URL returns 404 until
- * that date. Pages that list posts revalidate hourly, so it goes live on its
- * own without a redeploy.
- */
-export function isPostPublished(
-  post: Pick<BlogPost, 'publishDate'>,
-  today: string = getSiteToday(),
-): boolean {
-  return post.publishDate <= today
-}
-
-function isVisible(post: BlogPost, options: PostQueryOptions): boolean {
-  return options.includeScheduled === true || isPostPublished(post, options.today)
-}
-
 export function calculateReadingTime(content: string): number {
   const wordCount = content.split(/\s+/).filter(Boolean).length
   return Math.max(1, Math.ceil(wordCount / 200))
@@ -342,14 +305,13 @@ function normalizeDate(value: unknown, slug: string, field: 'publishDate' | 'las
   return parsed.toISOString().slice(0, 10)
 }
 
-export function getPostBySlug(slug: string, options: PostQueryOptions = {}): BlogPost | null {
+export function getPostBySlug(slug: string): BlogPost | null {
   const fullPath = path.join(postsDirectory, `${slug}.md`)
   if (!fs.existsSync(fullPath)) return null
-  const post = parsePostFile(slug, fullPath)
-  return post && isVisible(post, options) ? post : null
+  return parsePostFile(slug, fullPath)
 }
 
-export function getAllPosts(options: PostQueryOptions = {}): BlogPost[] {
+export function getAllPosts(): BlogPost[] {
   if (!fs.existsSync(postsDirectory)) return []
 
   const fileNames = fs.readdirSync(postsDirectory).filter((name) => name.endsWith('.md'))
@@ -359,7 +321,7 @@ export function getAllPosts(options: PostQueryOptions = {}): BlogPost[] {
     const slug = fileName.replace(/\.md$/, '')
     try {
       const post = parsePostFile(slug, path.join(postsDirectory, fileName))
-      if (post && isVisible(post, options)) posts.push(post)
+      if (post) posts.push(post)
     } catch (error) {
       console.error(`Skipping invalid post "${slug}":`, error)
     }
@@ -392,7 +354,10 @@ export function getRelatedPosts(post: BlogPost, limit = 4): BlogPost[] {
     .slice(0, limit)
 }
 
-/** Slugs of published posts; scheduled ones render on demand once their date arrives. */
-export function getAllPostSlugs(options: PostQueryOptions = {}): string[] {
-  return getAllPosts(options).map((post) => post.slug)
+export function getAllPostSlugs(): string[] {
+  if (!fs.existsSync(postsDirectory)) return []
+  return fs
+    .readdirSync(postsDirectory)
+    .filter((name) => name.endsWith('.md'))
+    .map((fileName) => fileName.replace(/\.md$/, ''))
 }

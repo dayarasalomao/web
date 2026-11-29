@@ -19,10 +19,8 @@ const nextConfig: NextConfig = {
     qualities: [75, 85, 100],
   },
   // The Markdown handler reads blog sources at request time (see src/proxy.ts).
-  // Pages that list or render posts also read them at request time when they
-  // revalidate, which is how a scheduled post goes live on its date.
   outputFileTracingIncludes: {
-    '/**': ['./content/posts/**/*.md'],
+    '/api/markdown/[[...path]]': ['./content/posts/**/*.md'],
   },
   async redirects() {
     return [

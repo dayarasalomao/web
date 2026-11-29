@@ -90,8 +90,6 @@ Reviewed image alt/caption values are documented in `docs/blog-image-editorial-r
 
 Blog images are placed editorially in Markdown beside the matching explanation, before the final H2. Never stack figures or put them inside lists, tables, FAQ, sources, or CTA sections. Secondary image captions may use the Markdown title (`![alt](src "existing caption")`); preserve medical disclaimers. Blog cards use decorative, uncropped 16:9 media and a branded panel when no image exists.
 
-Blog posts can be scheduled: a future `publishDate` (Brasília calendar, `src/lib/blog.ts`) keeps the post out of listings, related posts, the sitemap and Markdown, and its URL returns 404 until that date. Pages that list or render posts use `revalidate = 3600`, so the post goes live on its own within an hour of midnight, without a redeploy. Use real dates only: never backdate `publishDate`, and when releasing a batch, give each post its own future date. Live posts must not link to a post scheduled later (`npm run audit:seo` fails with `scheduled-internal-link`). Add a scheduled post to `public/llms.txt` only after it is live.
-
 Blog search titles use optional `seoTitle` (fallback: `title`); `title` remains the editorial H1. Use `Campo Grande (MS)` for local page titles. Keep educational articles specific to their questions, and link the specialist-choice guide to the canonical Campo Grande location page. Supplied Word image mappings are documented in `docs/blog-images-word-cross-reference.md` and `docs/blog-images-word-manifest.json`. Clinical adaptations and illustration provenance still need physician review before merge.
 
 ## Agent Readiness
